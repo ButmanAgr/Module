@@ -9,11 +9,11 @@ public class ModuleSt {
     }
     @И("Шаг из модуля2")
     public void onAction2() {
-        System.out.println("Привет!");
+        System.out.println("Пока!");
     }
     @И("Шаг из модуля3")
     public void onAction3() {
-        System.out.println("Привет!");
+        System.out.println("Ты пидор!");
     }
 
 }
